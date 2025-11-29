@@ -1,0 +1,88 @@
+.Marketing-Articles {
+    padding: 100px 0;
+}
+.Marketing-Articles h2{
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.text-top{
+    font-size:12px;
+    color: #7777779c;
+}
+.sec-color{
+    color:#00bfa6;
+    text-decoration: none;
+}
+.card {
+    border: none;
+    box-shadow:0 2px 10px  rgba(0, 0, 0, 0.05);
+    border-radius: 15px;
+    padding:0 0 15px 0;
+}
+.card-title{
+    font-size: 20px;
+}
+.card-text{
+    font-size: 14px;
+    color: #777;
+}
+.card .card-img-top {
+    border-radius: 15px;
+}
+
+.card .card-style {
+    font-size: 8px;
+    color: #777;
+
+}
+
+.Marketing-Articles .card:hover {
+    box-shadow: 5px 5px 15px rgba(54, 53, 53, 0.3);
+    transition: all 0.6s ;
+}
+.pro-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+h6{
+    align-items: center;
+    display: flex;
+}
+.prices{
+    display:flex;
+    gap:5px;
+}
+.old-price{
+    font-size:14px;
+    color:#777;
+    text-decoration: line-through;
+}
+.new-price{
+   font-size:14px;
+   color: #00bfa6;
+    font-weight: bold;
+}
+
+
+@media (max-width: 767px) {
+    .Marketing-Articles h2 {
+        font-size: 28px;
+    }
+
+    .card-img-top {
+        height: 150px;
+    }
+
+    .card {
+        padding-bottom: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-img-top {
+        height: 140px;
+    }
+}
